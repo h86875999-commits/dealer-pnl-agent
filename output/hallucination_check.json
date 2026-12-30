@@ -1,0 +1,7 @@
+{
+  "mode": "offline_template",
+  "total_numbers": 181,
+  "unverified_numbers": [],
+  "traceability_hit_rate": 1.0,
+  "method": "回查 analysis_result.json.evidence（含结构性白名单）"
+}

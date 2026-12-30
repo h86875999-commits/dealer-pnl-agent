@@ -1,0 +1,16 @@
+﻿month,store_id,store_name,country,is_focus_loss,metric,metric_label,deviation_pct,profit_impact_wan,z_score,score,revenue_up_profit_down,source
+2025-07,BR-RJ02,里约海湾店,巴西,True,total_exp,门店总费用,29.6,-25.42,13.4,99.9,False,store_monthly_pnl.csv | 2025-07 | BR-RJ02 | total_exp
+2024-06,CN-CQ02,重庆万象店,中国,True,total_exp,门店总费用,19.3,-23.79,8.7,99.9,True,store_monthly_pnl.csv | 2024-06 | CN-CQ02 | total_exp
+2025-11,AU-ME02,墨尔本东区店,澳大利亚,True,new_car_rev,新车收入,-28.0,-22.21,11.1,99.9,False,store_monthly_pnl.csv | 2025-11 | AU-ME02 | new_car_rev
+2024-06,CN-CQ02,重庆万象店,中国,True,new_car_rev,新车收入,37.7,13.29,14.9,99.8,True,store_monthly_pnl.csv | 2024-06 | CN-CQ02 | new_car_rev
+2025-04,US-DC02,华盛顿北店,美国,True,derivative_gp,衍生毛利,-41.6,-8.04,10.8,99.4,False,store_monthly_pnl.csv | 2025-04 | US-DC02 | derivative_gp
+2024-06,CN-CQ02,重庆万象店,中国,True,derivative_gp,衍生毛利,41.6,6.09,11.0,99.0,True,store_monthly_pnl.csv | 2024-06 | CN-CQ02 | derivative_gp
+2024-06,CN-CQ02,重庆万象店,中国,True,service_gp,售后毛利,33.4,6.75,7.9,98.7,True,store_monthly_pnl.csv | 2024-06 | CN-CQ02 | service_gp
+2025-02,UK-MN02,曼彻斯特店,英国,True,service_gp,售后毛利,-33.6,-5.49,7.9,98.1,False,store_monthly_pnl.csv | 2025-02 | UK-MN02 | service_gp
+2025-11,AU-ME02,墨尔本东区店,澳大利亚,True,total_exp,门店总费用,-16.7,22.37,7.6,97.7,False,store_monthly_pnl.csv | 2025-11 | AU-ME02 | total_exp
+2025-11,AU-ME02,墨尔本东区店,澳大利亚,True,derivative_gp,衍生毛利,-29.5,-4.5,7.6,96.1,False,store_monthly_pnl.csv | 2025-11 | AU-ME02 | derivative_gp
+2025-11,AU-ME02,墨尔本东区店,澳大利亚,True,service_gp,售后毛利,-23.0,-5.33,5.4,83.9,False,store_monthly_pnl.csv | 2025-11 | AU-ME02 | service_gp
+2024-09,DE-MU02,慕尼黑南店,德国,True,age_90plus_pct,90天以上库龄占比,13.0,11.21,5.2,83.9,False,store_monthly_pnl.csv | 2024-09 | DE-MU02 | age_90plus_pct
+2025-02,UK-MN02,曼彻斯特店,英国,True,service_visits,售后进场台次,-34.5,-0.0,9.9,81.2,False,store_monthly_pnl.csv | 2025-02 | UK-MN02 | service_visits
+2024-06,CN-CQ02,重庆万象店,中国,True,service_visits,售后进场台次,31.7,0.0,9.1,81.1,True,store_monthly_pnl.csv | 2024-06 | CN-CQ02 | service_visits
+2025-11,AU-ME02,墨尔本东区店,澳大利亚,True,service_visits,售后进场台次,-22.7,-0.0,6.5,72.8,False,store_monthly_pnl.csv | 2025-11 | AU-ME02 | service_visits

@@ -1,0 +1,50 @@
+{
+  "injected_events": 7,
+  "event_level": {
+    "tp": 6,
+    "precision": 1.0,
+    "recall": 0.8571,
+    "f1": 0.9231,
+    "false_positive": [],
+    "false_negative": [
+      "('2025-08', 'CN-SH01')"
+    ]
+  },
+  "metric_level": {
+    "tp": 3,
+    "precision": 0.2,
+    "recall": 0.4286,
+    "f1": 0.2727,
+    "false_positive": [
+      "('2024-06', 'CN-CQ02', 'derivative_gp')",
+      "('2024-06', 'CN-CQ02', 'new_car_rev')",
+      "('2024-06', 'CN-CQ02', 'service_gp')",
+      "('2024-06', 'CN-CQ02', 'service_visits')",
+      "('2024-06', 'CN-CQ02', 'total_exp')",
+      "('2024-09', 'DE-MU02', 'age_90plus_pct')",
+      "('2025-02', 'UK-MN02', 'service_gp')",
+      "('2025-11', 'AU-ME02', 'derivative_gp')",
+      "('2025-11', 'AU-ME02', 'new_car_rev')",
+      "('2025-11', 'AU-ME02', 'service_gp')",
+      "('2025-11', 'AU-ME02', 'service_visits')",
+      "('2025-11', 'AU-ME02', 'total_exp')"
+    ],
+    "false_negative": [
+      "('2024-06', 'CN-CQ02', 'new_car_gm_pct')",
+      "('2024-09', 'DE-MU02', 'new_car_gm_pct')",
+      "('2025-08', 'CN-SH01', 'op_profit')",
+      "('2025-11', 'AU-ME02', 'op_profit')"
+    ]
+  },
+  "top5_event_hit_rate": 0.7143,
+  "max_three_level_closure_error_wan": 0.02,
+  "scenario_stores": 8,
+  "decision_counts": {
+    "经营调整": 3,
+    "规模收缩": 2,
+    "关停评估": 3
+  },
+  "report_mode": "offline_template",
+  "report_traceability_hit_rate": 1.0,
+  "report_unverified_numbers": []
+}

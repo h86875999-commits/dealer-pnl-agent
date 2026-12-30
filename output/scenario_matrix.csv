@@ -1,0 +1,9 @@
+﻿month,store_id,store_name,country,base_op_wan,breakeven_rev_wan,margin_of_safety_pct,plan_a_op_wan,plan_b_op_wan,plan_c_op_wan,plan_c_cash_release_wan,decision,tier,source
+2025-12,CN-CQ02,重庆万象店,中国,3.76,1836.01,2.4,15.42,15.86,-11.73,258.17,经营调整,Tier-1,store_monthly_pnl.csv + inventory_age.csv | 2025-12 | CN-CQ02
+2025-12,DE-BE01,柏林中心店,德国,-18.47,2949.27,-9.1,-1.55,0.32,-40.94,374.56,规模收缩,Tier-2,store_monthly_pnl.csv + inventory_age.csv | 2025-12 | DE-BE01
+2025-12,DE-MU02,慕尼黑南店,德国,-33.79,2568.05,-21.9,-20.81,-12.82,-51.34,292.41,关停评估,Tier-3,store_monthly_pnl.csv + inventory_age.csv | 2025-12 | DE-MU02
+2025-12,US-DC02,华盛顿北店,美国,-23.82,2876.11,-13.5,-8.58,-6.32,-44.96,352.4,关停评估,Tier-3,store_monthly_pnl.csv + inventory_age.csv | 2025-12 | US-DC02
+2025-12,UK-MN02,曼彻斯特店,英国,-27.21,2098.24,-21.6,-16.96,-10.07,-41.57,239.4,关停评估,Tier-3,store_monthly_pnl.csv + inventory_age.csv | 2025-12 | UK-MN02
+2025-12,BR-RJ02,里约海湾店,巴西,14.03,1180.28,11.9,21.93,20.79,3.05,183.02,经营调整,Tier-1,store_monthly_pnl.csv + inventory_age.csv | 2025-12 | BR-RJ02
+2025-12,AU-SY01,悉尼北岸店,澳大利亚,-4.58,2109.66,-3.0,7.58,7.87,-21.61,283.89,经营调整,Tier-1,store_monthly_pnl.csv + inventory_age.csv | 2025-12 | AU-SY01
+2025-12,AU-ME02,墨尔本东区店,澳大利亚,-11.56,1891.02,-8.7,-1.05,1.94,-25.99,240.42,规模收缩,Tier-2,store_monthly_pnl.csv + inventory_age.csv | 2025-12 | AU-ME02

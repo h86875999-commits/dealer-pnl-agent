@@ -1,0 +1,8 @@
+﻿month,store_id,country,detect_metric,anomaly_type,injected_multiplier,business_reason
+2024-06,CN-CQ02,CN,new_car_gm_pct,增收不增利,1.38,冲量促销大幅让利（毛利率压缩至 45%），新车销量上升但毛利额反降
+2024-09,DE-MU02,DE,new_car_gm_pct,库龄恶化,0.62,90天以上库存占比抬升，清库折价侵蚀新车毛利
+2025-02,UK-MN02,UK,service_visits,售后下滑,0.66,技师流失导致售后进场台次骤降
+2025-04,US-DC02,US,derivative_gp,衍生下滑,0.58,金融保险渗透率下降，衍生毛利明显收缩
+2025-07,BR-RJ02,BR,total_exp,费用超支,1.65,区域获客补贴集中投放，营销费用大幅超预算
+2025-08,CN-SH01,CN,op_profit,温和放量,1.1,批发渠道补库存带来温和增量（用于评测挑战）
+2025-11,AU-ME02,AU,op_profit,爬坡不及预期,0.72,新店客流爬坡低于初始投资预测，固定费用摊薄不足

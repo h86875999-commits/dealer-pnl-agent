@@ -1,0 +1,6 @@
+﻿month,store_id,store_name,country,is_focus_loss,metric,metric_label,deviation_pct,profit_impact_wan,z_score,score,revenue_up_profit_down,source
+2025-07,BR-RJ02,里约海湾店,巴西,True,total_exp,门店总费用,29.6,-25.42,13.4,99.9,False,store_monthly_pnl.csv | 2025-07 | BR-RJ02 | total_exp
+2024-06,CN-CQ02,重庆万象店,中国,True,total_exp,门店总费用,19.3,-23.79,8.7,99.9,True,store_monthly_pnl.csv | 2024-06 | CN-CQ02 | total_exp
+2025-11,AU-ME02,墨尔本东区店,澳大利亚,True,new_car_rev,新车收入,-28.0,-22.21,11.1,99.9,False,store_monthly_pnl.csv | 2025-11 | AU-ME02 | new_car_rev
+2025-04,US-DC02,华盛顿北店,美国,True,derivative_gp,衍生毛利,-41.6,-8.04,10.8,99.4,False,store_monthly_pnl.csv | 2025-04 | US-DC02 | derivative_gp
+2025-02,UK-MN02,曼彻斯特店,英国,True,service_gp,售后毛利,-33.6,-5.49,7.9,98.1,False,store_monthly_pnl.csv | 2025-02 | UK-MN02 | service_gp
